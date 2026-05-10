@@ -1,0 +1,6 @@
+invoice_id,client_name,amount_due,due_date,contact_email,follow_up_count,payment_link,account_manager
+INV-TEST-001,Rajesh Kumar,45000.00,2026-05-07,rajesh.kumar@example.com,0,https://pay.example.com/inv001,Priya Sharma
+INV-TEST-002,Anita Desai,128500.50,2026-04-28,anita.desai@techcorp.in,1,https://pay.example.com/inv002,
+INV-TEST-003,Global Solutions Pvt Ltd,250000.00,2026-04-22,accounts@globalsolutions.com,2,https://pay.example.com/inv003,Vikram Mehta
+INV-TEST-004,Suresh Kapoor,45000.00,2026-04-15,suresh.kapoor@example.com,3,https://pay.example.com/inv004,
+INV-TEST-005,Royal Hospitality Group,890000.00,2026-03-15,accounts@royalhosp.com,5,,Priya Sharma

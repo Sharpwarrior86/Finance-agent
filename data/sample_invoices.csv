@@ -1,0 +1,51 @@
+invoice_id,client_name,amount_due,due_date,contact_email,follow_up_count,payment_link,account_manager
+INV-2026-001,Rajesh Kumar,45000.00,2026-05-07,rajesh.kumar@example.com,0,https://pay.example.com/inv001,Priya Sharma
+INV-2026-002,Anita Desai,128500.50,2026-05-05,anita.desai@techcorp.in,1,https://pay.example.com/inv002,
+INV-2026-003,Global Solutions Pvt Ltd,250000.00,2026-05-01,accounts@globalsolutions.com,2,https://pay.example.com/inv003,Vikram Mehta
+INV-2026-004,Suresh Kapoor,45000.00,2026-04-28,suresh.kapoor@example.com,1,https://pay.example.com/inv004,
+INV-2026-005,Bright Future Academy,85000.00,2026-05-09,finance@brightfuture.edu.in,0,https://pay.example.com/inv005,Priya Sharma
+INV-2026-006,Mehta Trading Co,190000.00,2026-04-20,accounts@mehtatrading.com,3,https://pay.example.com/inv006,
+INV-2026-007,Patel Enterprises,67500.00,2026-05-06,info@patelent.com,0,https://pay.example.com/inv007,Vikram Mehta
+INV-2026-008,Sharma & Associates,320000.00,2026-04-22,billing@sharmaassoc.com,2,,Priya Sharma
+INV-2026-009,Digital Dynamics Ltd,55000.00,2026-05-04,payments@digitaldyn.com,0,https://pay.example.com/inv009,
+INV-2026-010,CloudNine Technologies,175000.00,2026-04-30,finance@cloudnine.io,1,https://pay.example.com/inv010,Vikram Mehta
+INV-2026-011,Sunrise Exports,430000.00,2026-04-01,accounts@sunriseexports.com,4,,
+INV-2026-012,Lakshmi Industries,92000.00,2026-05-08,billing@lakshmiind.com,0,https://pay.example.com/inv012,Priya Sharma
+INV-2026-013,NexGen Software,145000.00,2026-04-25,finance@nexgensw.com,2,https://pay.example.com/inv013,
+INV-2026-014,Priya Textiles,78000.00,2026-04-26,accounts@priyatextiles.com,1,https://pay.example.com/inv014,Vikram Mehta
+INV-2026-015,Metro Builders,550000.00,2026-04-10,payments@metrobuilders.com,3,,Priya Sharma
+INV-2026-016,Agarwal Foods,36000.00,2026-05-12,finance@agarwalfoods.com,0,https://pay.example.com/inv016,
+INV-2026-017,TechMinds Solutions,210000.00,2026-04-24,billing@techminds.in,2,https://pay.example.com/inv017,Vikram Mehta
+INV-2026-018,Greenfield Organics,48500.00,2026-05-03,pay@greenfieldorg.com,0,https://pay.example.com/inv018,
+INV-2026-019,Royal Hospitality Group,890000.00,2026-03-15,accounts@royalhosp.com,5,,Priya Sharma
+INV-2026-020,Cascade Engineering,125000.00,2026-04-27,finance@cascadeeng.com,1,https://pay.example.com/inv020,
+INV-2026-021,Summit Pharma Ltd,310000.00,2026-04-23,billing@summitpharma.com,2,https://pay.example.com/inv021,Vikram Mehta
+INV-2026-022,Horizon Logistics,67000.00,2026-05-02,payments@horizonlog.com,0,https://pay.example.com/inv022,
+INV-2026-023,Pinnacle Investments,1250000.00,2026-03-20,finance@pinnacleinv.com,4,,Priya Sharma
+INV-2026-024,Emerald Healthcare,95000.00,2026-05-07,accounts@emeraldhealth.com,0,https://pay.example.com/inv024,
+INV-2026-025,Atlas Manufacturing,185000.00,2026-04-29,billing@atlasmfg.com,1,https://pay.example.com/inv025,Vikram Mehta
+INV-2026-026,Pioneer Education Trust,42000.00,2026-05-11,finance@pioneeredu.org,0,https://pay.example.com/inv026,
+INV-2026-027,Velocity Motors,375000.00,2026-04-18,accounts@velocitymotors.com,2,https://pay.example.com/inv027,
+INV-2026-028,Sapphire IT Services,158000.00,2026-04-19,payments@sapphireit.com,2,https://pay.example.com/inv028,Priya Sharma
+INV-2026-029,Crown Retail Chain,720000.00,2026-03-10,finance@crownretail.com,5,,
+INV-2026-030,Zenith Automotive,230000.00,2026-05-06,billing@zenithauto.com,0,https://pay.example.com/inv030,Vikram Mehta
+INV-2026-031,Fusion Creative Agency,54000.00,2026-05-08,accounts@fusioncreative.com,0,https://pay.example.com/inv031,
+INV-2026-032,Omega Chemicals,410000.00,2026-04-15,finance@omegachem.com,3,,Priya Sharma
+INV-2026-033,Nova Energy Solutions,168000.00,2026-05-05,payments@novaenergy.com,0,https://pay.example.com/inv033,
+INV-2026-034,Crest Constructions,290000.00,2026-04-21,billing@crestconst.com,2,https://pay.example.com/inv034,Vikram Mehta
+INV-2026-035,Stellar Communications,82000.00,2026-05-04,accounts@stellarcomm.com,0,https://pay.example.com/inv035,
+INV-2026-036,Titan Steel Works,560000.00,2026-04-12,finance@titansteel.com,3,,Priya Sharma
+INV-2026-037,Quantum Analytics,135000.00,2026-05-03,payments@quantumanal.com,0,https://pay.example.com/inv037,
+INV-2026-038,Pacific Traders,47500.00,2026-05-09,billing@pacifictraders.com,0,https://pay.example.com/inv038,Vikram Mehta
+INV-2026-039,Diamond Jewellers,950000.00,2026-03-05,accounts@diamondjew.com,5,,
+INV-2026-040,Crystal Clear Waters,73000.00,2026-05-10,finance@crystalclear.com,0,https://pay.example.com/inv040,
+INV-2026-041,Redwood Consulting,195000.00,2026-04-26,payments@redwoodcons.com,1,https://pay.example.com/inv041,Priya Sharma
+INV-2026-042,Bluestar Aviation,445000.00,2026-04-17,billing@bluestaraviation.com,2,https://pay.example.com/inv042,
+INV-2026-043,Ironclad Security,88000.00,2026-05-07,accounts@ironcladsc.com,0,https://pay.example.com/inv043,Vikram Mehta
+INV-2026-044,Golden Harvest Farms,156000.00,2026-04-28,finance@goldenharvest.com,1,,
+INV-2026-045,Silver Line Transport,275000.00,2026-04-16,payments@silverline.com,2,https://pay.example.com/inv045,Priya Sharma
+INV-2026-046,Phoenix Renewables,340000.00,2026-04-23,billing@phoenixrenew.com,1,https://pay.example.com/inv046,
+INV-2026-047,Majestic Hotels,620000.00,2026-03-01,accounts@majestichotels.com,5,,Vikram Mehta
+INV-2026-048,Vertex Solutions,105000.00,2026-04-25,finance@vertexsol.com,1,https://pay.example.com/inv048,
+INV-2026-049,Eclipse Digital Media,69000.00,2026-05-09,payments@eclipsedm.com,0,https://pay.example.com/inv049,Priya Sharma
+INV-2026-050,Monarch Packaging,215000.00,2026-04-22,billing@monarchpkg.com,2,https://pay.example.com/inv050,
